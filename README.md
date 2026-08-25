@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-GOPY841112MBCNRL06
+GOPY841112MBCNRL06
